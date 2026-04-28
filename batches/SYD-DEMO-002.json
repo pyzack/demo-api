@@ -1,0 +1,26 @@
+{
+  "$schema": "SYD.Batch.v1",
+  "batch_id": "SYD-DEMO-002",
+  "product": {
+    "name": "Organic Extra Virgin Olive Oil",
+    "variety": "Ogliarola",
+    "origin": "Puglia, Italy"
+  },
+  "status": "in_transit",
+  "chain_of_custody": [
+    { "step": "harvest", "location": "Andria, IT", "timestamp": "2026-04-13T07:20:00Z", "actor": "Masseria Sole" },
+    { "step": "pressing", "location": "Andria, IT", "timestamp": "2026-04-13T13:10:00Z", "actor": "Masseria Sole" },
+    { "step": "bottling", "location": "Barletta, IT", "timestamp": "2026-04-16T09:45:00Z", "actor": "Celerya Bottling Co." },
+    { "step": "shipped", "location": "Bari Port, IT", "timestamp": "2026-04-23T17:35:00Z", "carrier": "DHL Cold Chain" }
+  ],
+  "compliance": {
+    "FSMA_204": { "status": "warning", "verified_at": "2026-04-16T10:10:00Z" },
+    "EU_DPP": { "status": "active", "id": "DPP-IT-2026-002" }
+  },
+  "sensors": {
+    "temperature_c": { "min": 13.8, "max": 28.5, "avg": 19.9, "nominal_range": [12, 22] },
+    "humidity_pct": { "avg": 52 }
+  },
+  "expected_delivery": "2026-04-30",
+  "destination": "Roma DC, IT"
+}

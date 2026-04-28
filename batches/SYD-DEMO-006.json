@@ -1,0 +1,26 @@
+{
+  "$schema": "SYD.Batch.v1",
+  "batch_id": "SYD-DEMO-006",
+  "product": {
+    "name": "Cold-Pressed Lemon Juice",
+    "variety": "Femminello",
+    "origin": "Sicily, Italy"
+  },
+  "status": "delivered",
+  "chain_of_custody": [
+    { "step": "harvest", "location": "Siracusa, IT", "timestamp": "2026-04-10T05:55:00Z", "actor": "Agrumi Sud" },
+    { "step": "pressing", "location": "Siracusa, IT", "timestamp": "2026-04-10T12:25:00Z", "actor": "Agrumi Sud" },
+    { "step": "bottling", "location": "Catania, IT", "timestamp": "2026-04-12T09:40:00Z", "actor": "Celerya Beverages" },
+    { "step": "delivered", "location": "Palermo DC, IT", "timestamp": "2026-04-20T13:05:00Z", "carrier": "GLS Cold Chain" }
+  ],
+  "compliance": {
+    "FSMA_204": { "status": "passed", "verified_at": "2026-04-12T10:05:00Z" },
+    "EU_DPP": { "status": "active", "id": "DPP-IT-2026-006" }
+  },
+  "sensors": {
+    "temperature_c": { "min": 3.8, "max": 6.7, "avg": 5.1, "nominal_range": [2, 8] },
+    "humidity_pct": { "avg": 58 }
+  },
+  "expected_delivery": "2026-04-20",
+  "destination": "Palermo DC, IT"
+}

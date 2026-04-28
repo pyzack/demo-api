@@ -1,0 +1,26 @@
+{
+  "$schema": "SYD.Batch.v1",
+  "batch_id": "SYD-DEMO-005",
+  "product": {
+    "name": "Aged Parmigiano Reggiano",
+    "variety": "24-Month",
+    "origin": "Emilia-Romagna, Italy"
+  },
+  "status": "in_transit",
+  "chain_of_custody": [
+    { "step": "production", "location": "Parma, IT", "timestamp": "2026-03-01T09:00:00Z", "actor": "Caseificio Alto" },
+    { "step": "aging_complete", "location": "Parma, IT", "timestamp": "2026-04-18T11:30:00Z", "actor": "Caseificio Alto" },
+    { "step": "packaging", "location": "Reggio Emilia, IT", "timestamp": "2026-04-19T14:20:00Z", "actor": "Celerya Foods" },
+    { "step": "shipped", "location": "Bologna, IT", "timestamp": "2026-04-24T07:50:00Z", "carrier": "DHL Food Freight" }
+  ],
+  "compliance": {
+    "FSMA_204": { "status": "passed", "verified_at": "2026-04-19T14:45:00Z" },
+    "EU_DPP": { "status": "active", "id": "DPP-IT-2026-005" }
+  },
+  "sensors": {
+    "temperature_c": { "min": 10.9, "max": 14.8, "avg": 12.4, "nominal_range": [8, 16] },
+    "humidity_pct": { "avg": 63 }
+  },
+  "expected_delivery": "2026-04-30",
+  "destination": "Verona DC, IT"
+}

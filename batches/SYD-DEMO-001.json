@@ -1,0 +1,26 @@
+{
+  "$schema": "SYD.Batch.v1",
+  "batch_id": "SYD-DEMO-001",
+  "product": {
+    "name": "Organic Extra Virgin Olive Oil",
+    "variety": "Coratina",
+    "origin": "Puglia, Italy"
+  },
+  "status": "in_transit",
+  "chain_of_custody": [
+    { "step": "harvest", "location": "Bitonto, IT", "timestamp": "2026-04-12T08:00:00Z", "actor": "Frantoio Verde" },
+    { "step": "pressing", "location": "Bitonto, IT", "timestamp": "2026-04-12T14:30:00Z", "actor": "Frantoio Verde" },
+    { "step": "bottling", "location": "Bari, IT", "timestamp": "2026-04-15T10:00:00Z", "actor": "Celerya Bottling Co." },
+    { "step": "shipped", "location": "Bari Port, IT", "timestamp": "2026-04-22T18:00:00Z", "carrier": "DHL Cold Chain" }
+  ],
+  "compliance": {
+    "FSMA_204": { "status": "passed", "verified_at": "2026-04-15T10:30:00Z" },
+    "EU_DPP": { "status": "active", "id": "DPP-IT-2026-001" }
+  },
+  "sensors": {
+    "temperature_c": { "min": 14.2, "max": 18.7, "avg": 16.3, "nominal_range": [12, 22] },
+    "humidity_pct": { "avg": 48 }
+  },
+  "expected_delivery": "2026-04-29",
+  "destination": "Milano DC, IT"
+}

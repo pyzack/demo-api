@@ -1,0 +1,26 @@
+{
+  "$schema": "SYD.Batch.v1",
+  "batch_id": "SYD-DEMO-003",
+  "product": {
+    "name": "Organic Tomato Passata",
+    "variety": "San Marzano",
+    "origin": "Campania, Italy"
+  },
+  "status": "delivered",
+  "chain_of_custody": [
+    { "step": "harvest", "location": "Nocera, IT", "timestamp": "2026-04-09T06:45:00Z", "actor": "Coop Rosso" },
+    { "step": "processing", "location": "Salerno, IT", "timestamp": "2026-04-10T11:20:00Z", "actor": "Coop Rosso" },
+    { "step": "packaging", "location": "Salerno, IT", "timestamp": "2026-04-11T15:00:00Z", "actor": "Celerya Foods" },
+    { "step": "delivered", "location": "Napoli DC, IT", "timestamp": "2026-04-18T09:10:00Z", "carrier": "TNT Food Logistics" }
+  ],
+  "compliance": {
+    "FSMA_204": { "status": "passed", "verified_at": "2026-04-11T15:20:00Z" },
+    "EU_DPP": { "status": "active", "id": "DPP-IT-2026-003" }
+  },
+  "sensors": {
+    "temperature_c": { "min": 15.1, "max": 20.4, "avg": 17.2, "nominal_range": [12, 22] },
+    "humidity_pct": { "avg": 50 }
+  },
+  "expected_delivery": "2026-04-18",
+  "destination": "Napoli DC, IT"
+}
